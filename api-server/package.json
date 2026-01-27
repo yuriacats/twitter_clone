@@ -7,7 +7,7 @@
   "dependencies": {
     "@prisma/client": "^6.5.0",
     "@types/jsonwebtoken": "^9.0.9",
-    "hono": "^4.7.4",
+    "hono": "^4.11.7",
     "jose": "^6.0.10",
     "jsonwebtoken": "^9.0.2",
     "prisma": "^6.5.0",
